@@ -1,163 +1,49 @@
-# 👋 Hi, I'm Mohamed Lotfy
+# Mohamed Lotfy
 
-### Full-Stack .NET Developer | Generative AI Engineer | QA Automation Specialist
+**Full-Stack .NET Developer** · ASP.NET Core · Angular · SQL Server · MongoDB · AI/RAG
 
----
+Computer Science graduate from Zagazig University (2025, GPA 3.22, Very Good with Honors). Trained at ITI in Full-Stack .NET & Generative AI (Jan-Jun 2026) and at DEPI in Software Testing Automation (Nov 2024 - May 2025). Currently in the NTI MEAN-stack programme (Oct 2026 - present).
 
-## 🚀 About Me
+I build web products end to end: ASP.NET Core REST APIs, Angular front ends, SQL Server or MongoDB data layers, and AI features (RAG, LLM chat) where they actually help the product.
 
-I'm a passionate **Full-Stack .NET Developer** and **Generative AI Engineer** with professional training from **ITI (Information Technology Institute)** and hands-on experience building web applications, AI-powered systems, automation testing frameworks, and IoT solutions.
+Open to junior .NET / full-stack roles in Egypt or remote.
 
-I enjoy transforming ideas into real-world products using modern technologies, clean architecture, and scalable development practices.
+## Featured projects
 
-🎓 Computer Science Graduate — Zagazig University
+### [InsightX](https://github.com/InsightXTeam/InsightX-Project) - AI business-intelligence platform
+Graduation project (academic team project). Business reports go in; RAG retrieval, LLM analysis, alerts and a chat assistant come out, with per-tenant data isolation.
+`ASP.NET Core` `Clean Architecture` `Angular` `RAG` `LLM`
 
-🏆 ITI Graduate — Full-Stack .NET & Generative AI
+### [NTI Shop](https://github.com/NTI-MEAN-STACK/nti-ecommerce-mean) - MEAN e-commerce platform
+Course project. Angular 22 storefront and admin dashboard on an Express 5 REST API with MongoDB Atlas, JWT + OTP auth and Cloudinary uploads.
+[Live store](https://nti-ecommerce-mean.pages.dev/) · [API](https://nti-ecommerce-mean.vercel.app/)
+`Angular` `Express` `MongoDB` `TypeScript`
 
-🧪 DEPI Graduate — Software Testing Automation
+### [Production RAG System with Guardrails](https://github.com/mohamed00112200/Production-RAG-System-with-Guardrails)
+Document question answering: embeddings in ChromaDB, retrieval and guardrails, answers grounded in the source documents.
+`Node.js` `OpenAI` `ChromaDB`
 
-🌍 Open to Full-Stack .NET, Backend, AI Engineering, and QA Automation opportunities.
+### [AI Agent Workflow with Tools](https://github.com/mohamed00112200/AI-Agent-Workflow-with-Tools)
+An agent that decides which tool to call (weather, email) to finish a request, built on the OpenAI Agents SDK and local Ollama models.
+`Node.js` `OpenAI Agents SDK` `Ollama`
 
-### Connect With Me
+### [Student Department Management API](https://github.com/mohamed00112200/Student-Department-Management-API)
+REST API with full CRUD over students and departments, EF Core, SQL Server and Swagger docs.
+`ASP.NET Core Web API` `EF Core` `SQL Server`
 
-🌐 Portfolio:  
-https://mohamed-lotfy.vercel.app/
+## Toolkit
 
-💼 LinkedIn:  
-https://www.linkedin.com/in/mohamed-lotfy-620518318/
+| Area | Tools |
+| --- | --- |
+| Backend | C#, ASP.NET Core, Web API, MVC, EF Core, LINQ, JWT auth |
+| Frontend | Angular, TypeScript, HTML/CSS, Bootstrap |
+| Data | SQL Server, MongoDB, database design |
+| AI | RAG, embeddings, OpenAI and Ollama, prompt engineering, agents |
+| Testing | Selenium, Playwright, TestNG, Postman |
+| Tooling | Git, GitHub, Docker basics, n8n |
 
-📧 Email:  
-mohamedmm6723423@gmail.com
+## Elsewhere
 
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cs,js,html,css" />
-</p>
-
-### .NET Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet" />
-</p>
-
-- ASP.NET Core
-- ASP.NET MVC
-- Web API
-- Entity Framework Core
-- LINQ
-- SQL Server
-- REST APIs
-- Authentication & Authorization
-- Clean Architecture
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-- SQL Server
-- Database Design
-- Relational Databases
-
-### AI & Generative AI
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-- Generative AI
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- AI Agents
-- AI Chatbots
-- Ollama Integration
-- LLM Applications
-
-### Software Testing
-
-<p>
-<img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" />
-<img src="https://playwright.dev/img/playwright-logo.svg" width="48" />
-</p>
-
-- Selenium
-- Playwright
-- TestNG
-- Manual Testing
-- Automation Testing
-- SDLC
-- STLC
-- Test Case Design
-- Defect Reporting
-- QA Documentation
-
-### Mobile & IoT
-
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,arduino" />
-</p>
-
-- Flutter
-- ESP32
-- Arduino
-- Smart Systems
-- Real-Time Monitoring
-- IoT Integration
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman" />
-</p>
-
----
-
-## 🎓 Education
-
-### Bachelor of Computer Science
-
-Faculty of Computers & Artificial Intelligence
-
-Zagazig University
-
-**GPA: 3.22 (Very Good with Honors)**
-
----
-
-## 🏅 Certifications
-
-- ITI Professional Training Program – Full-Stack .NET & Generative AI
-- Digital Egypt Pioneers Initiative (DEPI) – Software Testing Automation
-- MaharaTech – Database Fundamentals
-
----
-
-## 🔥 Featured Areas
-
-🤖 Generative AI Applications
-
-🌐 Full-Stack Web Development
-
-🧪 Automation Testing
-
-☁️ REST APIs & Backend Systems
-
-📱 Mobile Applications
-
-🚦 IoT & Smart Monitoring Systems
-
----
-
-### ⭐ Building scalable software, intelligent systems, and innovative solutions.
+- Portfolio: https://mohamed-lotfy.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mohamedlotfydev/
+- Email: mohamedmm6723423@gmail.com
