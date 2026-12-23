@@ -2,7 +2,7 @@
 
 **Full-Stack .NET Developer** · ASP.NET Core · Angular · SQL Server · MongoDB · AI/RAG
 
-Computer Science graduate from Zagazig University (2025, GPA 3.22, Very Good with Honors). Trained at ITI in Full-Stack .NET & Generative AI (Jan-Jun 2026) and at DEPI in Software Testing Automation (Nov 2024 - May 2025). Currently in the NTI MEAN-stack programme (Oct 2026 - present).
+Bachelor of Chemistry & Computer Science, Faculty of Science, Zagazig University (2025, GPA 3.22, Very Good with Honors). Trained at ITI in Full-Stack .NET & Generative AI (Jan-Jun 2026) and at DEPI in Software Testing Automation (Nov 2024 - May 2025). Currently in the NTI MEAN-stack programme (Oct 2026 - present).
 
 I build web products end to end: ASP.NET Core REST APIs, Angular front ends, SQL Server or MongoDB data layers, and AI features (RAG, LLM chat) where they actually help the product.
 
